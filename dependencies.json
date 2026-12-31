@@ -13,11 +13,14 @@
     "python3-qrcode"
   ],
   "pkg": [
-    "py38-qrcode"
+    "textproc/py-qrcode"
   ],
   "pip": {
     "win32": [
-      "qrcode"
+      "qrcode[pil]"
+    ],
+    "darwin": [
+      "qrcode[pil]"
     ]
   }
 }
