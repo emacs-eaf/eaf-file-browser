@@ -1,16 +1,19 @@
 {
   "pacman": [
     "python-qrcode",
+    "python-pillow",
     "filebrowser-bin"
   ],
   "emerge": [
-    "dev-python/qrcode"
+    "dev-python/qrcode",
+    "dev-python/pillow"
   ],
   "apt": [
     "python3-qrcode"
   ],
   "dnf": [
-    "python3-qrcode"
+    "python3-qrcode",
+    "python3-pillow"
   ],
   "pkg": [
     "textproc/py-qrcode"
